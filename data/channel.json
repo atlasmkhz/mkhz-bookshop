@@ -1,0 +1,164 @@
+{
+ "_읽는법": "엠케이아틀라스 유튜브 채널에 올린 영상 중 아틀라스에 아직 적히지 않은 것. scripts/build_books.py --program 이 아틀라스 영상 뒤에 이어 붙인다(이미 있는 영상은 건너뜀). len 은 채널 페이지에 적힌 실제 길이(분)로, 아틀라스에 길이가 없거나 틀린 영상을 바로잡는다. 1시간 넘는 영상은 적지 않는다(앞부분만 튼다). 쇼츠 · 1시간 반복 · 라이브는 넣지 않는다. 채널에 새 영상을 올리면 items 에 한 줄(id = 주소의 v= 값, title, min = 길이 + 0.25)을 더한다.",
+ "checked": "2026-12-13",
+ "items": [
+  {
+   "id": "gO7Al8BCN3M",
+   "title": "아들의 양복 — 평생 남의 양복을 지은 아버지 [AI 단편영화]",
+   "min": 6.13
+  },
+  {
+   "id": "j_VxhYI6ZMQ",
+   "title": "리와인드 — 우리가 사는 오늘은 몇 번째 실행일까",
+   "min": 4.2
+  },
+  {
+   "id": "Q58iro-QbKU",
+   "title": "강화도조약과 임오군란 — 1876 조선의 문이 열리던 날 (역사 다큐)",
+   "min": 8.37
+  },
+  {
+   "id": "3tTvfavvGgE",
+   "title": "꽃이 만든 온도 (Official MV)",
+   "min": 5.08
+  },
+  {
+   "id": "Jcy1y4jBPWc",
+   "title": "그가 남긴 노래, The way of 이태석 — 이태석 신부 헌정 뮤직필름",
+   "min": 2.88
+  },
+  {
+   "id": "C8ybmoqHXI4",
+   "title": "임을 위한 행진곡의 뿌리 — 윤상원과 박기순, 들불야학의 노래",
+   "min": 3.78
+  },
+  {
+   "id": "pgn0cKT5wi4",
+   "title": "세월호 추모곡 모음 〈묻고 싶어서〉 〈별이 된 너에게〉",
+   "min": 10.28
+  },
+  {
+   "id": "8sI7P7axf30",
+   "title": "노무현, 사람 사는 세상을 말하다 〈사람사는 세상〉 (vol.1)",
+   "min": 5.02
+  },
+  {
+   "id": "b4iVaQHTYS0",
+   "title": "노무현, 시민이 주인인 민주주의를 꿈꾸다 〈진보적 시민민주주의〉 (vol.6)",
+   "min": 4.57
+  },
+  {
+   "id": "YfFyXYZo1Hw",
+   "title": "양자 얽힘 사랑 〈인연의 공명〉",
+   "min": 3.78
+  },
+  {
+   "id": "T1-FJJwUBBg",
+   "title": "그대 사람을 어떻게 보나요 — 사람을 보는 시선 (감성 발라드)",
+   "min": 3.83
+  },
+  {
+   "id": "2LPv44tefic",
+   "title": "경이로운 하루 — 나는 왜 아직 그 자리에 있는 것만 같을까",
+   "min": 4.12
+  },
+  {
+   "id": "6dYJU63bVRw",
+   "title": "여신의 눈 Part 1 — 국가 이전, 인간은 신을 어떻게 만들었나",
+   "min": 3.63
+  },
+  {
+   "id": "yZKH4ZSKaVk",
+   "title": "여신의 눈 제1악장 — 여신, 다시 눈뜨다 (홍산문화와 단군신화)",
+   "min": 3.83
+  },
+  {
+   "id": "DoyqMdluOfc",
+   "title": "여신의 눈 제2악장 — 옥의 심장, 제단의 피 (우하량 유적)",
+   "min": 4.65
+  },
+  {
+   "id": "oyKXtTuZn_I",
+   "title": "여신의 눈 제3악장 — 치우, 지워진 전쟁",
+   "min": 5.83
+  },
+  {
+   "id": "jdRGiWnDPpo",
+   "title": "여신의 눈 제4악장 — 고조선, 기억의 방패",
+   "min": 3.8
+  },
+  {
+   "id": "NOFQnJneOR8",
+   "title": "북방의 별 — 고구려 건국신화 고주몽",
+   "min": 5.3
+  },
+  {
+   "id": "MDLRgvcqGJY",
+   "title": "황조가 — 고구려 유리왕의 노래",
+   "min": 4.25
+  },
+  {
+   "id": "t4ZHUjka24o",
+   "title": "구지가 (레게 버전) — 거북아 거북아 머리를 내어라",
+   "min": 3.6
+  },
+  {
+   "id": "jg9Xyh-sAIY",
+   "title": "정읍사 — 달빛 아래 남편을 기다리는 백제의 노래",
+   "min": 3.47
+  },
+  {
+   "id": "qH6YlQuJw1E",
+   "title": "공후인(箜篌引) — 님아 그 강을 건너지 마오 (국악 발라드)",
+   "min": 3.48
+  },
+  {
+   "id": "yVScIgmcLc8",
+   "title": "독립군가 2025 리메이크 — 가사는 그대로, 리듬은 새롭게",
+   "min": 3.5
+  },
+  {
+   "id": "BLMyNbx0pP0",
+   "title": "날으는 홍범도가 — 포크로 다시 부른 구국 영웅의 노래",
+   "min": 3.65
+  },
+  {
+   "id": "Kx2GHi6elgo",
+   "title": "날으는 홍범도가 — 록 리믹스",
+   "min": 3.1
+  },
+  {
+   "id": "y_nvITHLRjQ",
+   "title": "날으는 홍범도가 — 따라 부르기 (반주 + 가사)",
+   "min": 3.68
+  }
+ ],
+ "len": {
+  "VkvhYA-umnI": 0.27,
+  "djbs9szPJGI": 1.22,
+  "Z-sgwnYysIQ": 1.32,
+  "1PSUhqoBJek": 4.05,
+  "lGMDwoFm7rc": 3.62,
+  "UXWZSEloV4E": 4.08,
+  "5J36FwfFq70": 24.9,
+  "2S7ugqPhHWs": 5.9,
+  "AUKa94wpIag": 2.83,
+  "Uo3BsVcfCDc": 55.85,
+  "6Fvn3CHixAA": 3.17,
+  "sXfwsXNtiHE": 4.48,
+  "Z-KdZONjImU": 5.27,
+  "NHwoPJJwEXQ": 4.63,
+  "vtPFPhE1zN8": 3.57,
+  "QjMDBgA3Low": 6.0,
+  "ohzms66l0TE": 3.82,
+  "IthyNGuvybk": 3.42,
+  "5RmKG_MQAjw": 3.58,
+  "9xFuCmdf1Mk": 3.25,
+  "Aecqgxg_gro": 3.68,
+  "VBRVQL9UI-4": 3.7,
+  "PiVxckND7Xw": 3.97,
+  "3HLqfHwfJE8": 3.22,
+  "ePf3DauENWk": 3.85,
+  "V00Ydo-E0w8": 3.23
+ }
+}

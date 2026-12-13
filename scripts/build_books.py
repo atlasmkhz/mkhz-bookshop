@@ -895,6 +895,20 @@ def build_program(src):
             items.append({'id': vid, 'title': plain(title), 'min': round(mins + 0.25, 2)})
     except Exception as e:  # noqa
         log('  상영 목록: 과학 영상을 못 읽음', e)
+    # 채널에만 있고 아틀라스에 아직 안 적힌 영상 (data/channel.json — 채널 페이지를 보고 적은 것)
+    try:
+        ch = json.load(open(os.path.join(ROOT, 'data', 'channel.json'), encoding='utf-8'))
+        for it in items:                      # 아틀라스에 길이가 없거나 틀린 것은 채널의 실제 길이로
+            ln = (ch.get('len') or {}).get(it['id'])
+            if ln:
+                it['min'] = round(max(0.5, ln + 0.25), 2)
+        have = {it['id'] for it in items}
+        for it in ch.get('items') or []:
+            if it.get('id') and it['id'] not in have:
+                items.append({'id': it['id'], 'title': it.get('title', ''), 'min': it.get('min', 4.25)})
+                have.add(it['id'])
+    except (OSError, ValueError) as e:  # noqa
+        log('  상영 목록: data/channel.json 을 못 읽음', e)
     return items
 
 
