@@ -236,6 +236,8 @@ function shelfLabelOne(g, text, w, h, d, s, color) {
   g.add(m);
 }
 
+// 새 1층 시험판(interior.js)이 같은 자리에 고운 책을 꽂을 때
+export function shelfParts() { return { real, fillers }; }
 // 진짜 책이 꽂힌 자리 (첫 방문 길잡이가 가까운 책장을 찾을 때)
 export function bookSpots() { return real.map((r) => new THREE.Vector3().setFromMatrixPosition(r.matrix)); }
 

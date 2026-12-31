@@ -844,6 +844,7 @@ function secretStudy(scene, room, books) {
   bookcase(leaf, { obstacles: [], seats: [] }, { x: 0, z: 0, rotY: Math.PI / 2, w: doorZ1 - doorZ0 - 0.04, h: 2.25, d: 0.32, rows: 5, books: [[]], live: true });
   hinge.add(leaf);
   scene.add(hinge);
+  room.secretDoor = hinge;
   // 벽에 붙은 양옆 책장 (문과 이어져 보이게)
   bookcase(scene, room, { x: x1 + 0.16, z: (z0 + doorZ0) / 2 + 0.05, rotY: Math.PI / 2, w: doorZ0 - z0 - 0.1, h: 2.25, d: 0.32, rows: 5, noBooks: false, books: [[]] });
   bookcase(scene, room, { x: x1 + 0.16, z: (doorZ1 + z1) / 2 - 0.05, rotY: Math.PI / 2, w: z1 - doorZ1 - 0.1, h: 2.25, d: 0.32, rows: 5, books: [[]] });
@@ -1216,6 +1217,7 @@ function swingDoor(scene, center, width, h, axis) {
     hinge.add(leaf);
     if (axis === 'z') hinge.position.set(center.x + 0.04, 0, center.z + s * half);
     else { hinge.position.set(center.x - s * half, 0, center.z + 0.04); hinge.rotation.y = -Math.PI / 2; }
+    hinge.userData.nxDoor = true;
     scene.add(hinge);
     leaves.push({ hinge, s });
   }

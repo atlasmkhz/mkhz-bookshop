@@ -91,7 +91,12 @@ const fill = new THREE.DirectionalLight('#fff4e4', 0.4);
 fill.position.set(4, 8, 10);
 scene.add(fill);
 
+// 새 1층 시험판: 주소 끝에 ?next=1 을 붙였을 때만. 다 받으면 옛 안쪽 모습과 바꿔 끼우고, 못 받으면 옛 모습 그대로
+const NEXT = new URLSearchParams(location.search).get('next') === '1' ? await import('./interior.js') : null;
+let nextRoom = null;
+if (NEXT) NEXT.prepareNext();
 const room = buildCabin(scene, LIB.books);
+const cabinKids = NEXT ? scene.children.slice() : null;
 buildForest(scene, room, program);
 const shelfBooks = finalizeBooks(scene);
 buildNav(room);
@@ -2133,6 +2138,7 @@ function frame(now) {
   } else rippleMesh.material.opacity = 0;
   updateCamera(dt);
   updateCutaway(dt);
+  if (nextRoom) nextRoom.update(dt, t, dayNight.night);
   if (me.entered) {
     updateCanopies(room, me.pos, camera.position, dt);
     const out = isOutdoor(me.pos);
@@ -2186,5 +2192,15 @@ function frame(now) {
   placeTags(camera, VW(), VH(), me.entered ? me.pos : cam.target);
 }
 requestAnimationFrame(frame);
+if (NEXT) {
+  const bodies = function* () {
+    if (me.entered) yield { p: me.pos, r: 0.46 };
+    for (const r of remotes.values()) yield { p: r.pos, r: 0.46 };
+    for (const c of cats.cats) yield { p: c.pos, r: 0.34 };
+    if (me.myCat) yield { p: me.myCat.pos, r: 0.34 };
+    for (const o of [panda, ...(dogs.dogs || [])]) if (o.pos) yield { p: o.pos, r: 0.36 };
+  };
+  NEXT.installNext({ scene, room, renderer, camera, raycaster, shelfBooks, cabinKids, bodies }).then((n) => { nextRoom = n; window.shop.next = n; }).catch((e) => console.warn('새 1층을 못 불러와 옛 모습으로 둡니다', e));
+}
 
 window.shop = { deer, panda, pace, targetFps, guide, guideSpots, guideStart, guideEvent, pair, askPair, acceptPair, onPairMsg, pairPos, club, startClub, handle, renderer, look, setLook, workshop, craft, startCraft, exitCraft, craftHit, gallery, artLook, endArtLook, startWood, exitWood, woodView, toggleApron, openArt, openArtUpload, shopCount, sound, copy, startCopy, exitCopy, loopWalk, startLoop, fwView, startFwView, endFwView, scene, camera, room, me, cats, dogs, fires, sky, fw, hs, star, startStar, exitStar, startHide, stopHide, playCat, callCat, fireFw, openFireworks, startGaze, exitGaze, tossLog, get net() { return net; }, cam, dayNight, onTap, pick, remotes, walkTo, switchToP2P, LIB, CABIN, program, ui };
